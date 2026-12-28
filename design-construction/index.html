@@ -89,13 +89,24 @@ summary{font-weight:700;cursor:pointer;font-size:16.5px}details p{color:var(--mu
 @media(max-width:760px){.info{grid-template-columns:1fr}}
 .contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;text-align:left;margin-top:44px;align-items:start}
 @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
-form{background:#fff;color:var(--ink);border-radius:14px;padding:30px;text-align:left}
-form label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
-form label:first-child{margin-top:0}
-form input,form select,form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:15px;background:#fdfbf7}
+form{background:linear-gradient(180deg,#fffdf8,#fff);color:var(--ink);border:2px solid var(--gold);border-radius:20px;padding:34px 32px 30px;text-align:left;box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 6px rgba(201,164,92,.15);position:relative}
+form .free-badge{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1c1607;font-weight:800;font-size:14px;letter-spacing:.08em;border-radius:999px;padding:6px 16px;margin-bottom:14px}
+form h3{font-family:"Songti SC","Noto Serif SC",serif;font-size:clamp(24px,3.4vw,32px);line-height:1.25}
+form h3 em{font-style:normal;color:#a8833f}
+form .form-sub{color:var(--muted);font-size:15px;margin-top:10px;line-height:1.7}
+form .perks{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+form .perks span{background:#f7efdb;border:1px solid rgba(201,164,92,.5);color:#7a5f22;font-size:13px;font-weight:700;border-radius:999px;padding:6px 12px}
+form label{display:block;font-size:14px;font-weight:700;margin:18px 0 6px}
+form label i{font-style:normal;color:#c0392b}
+form .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){form .row2{grid-template-columns:1fr}form{padding:28px 22px 24px}}
+form input,form select,form textarea{width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:#fdfbf7;transition:border-color .2s,box-shadow .2s}
+form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,164,92,.22);background:#fff}
 form textarea{min-height:86px;resize:vertical}
-form button{margin-top:22px;width:100%;border:0;cursor:pointer}
-.form-note{color:var(--muted);font-size:13px;margin-top:14px}
+form button{margin-top:26px;width:100%;border:0;cursor:pointer;font-size:19px;font-weight:800;letter-spacing:.06em;padding:18px 20px;border-radius:12px}
+.form-note{color:var(--muted);font-size:13px;margin-top:14px;line-height:1.7;text-align:center}
+.contact h2{font-size:clamp(34px,5vw,52px)}
+.contact .free-line{color:var(--gold2);font-weight:700;font-size:17px}
 .wechat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:30px;text-align:center}
 .qr{width:190px;height:190px;margin:18px auto;border:2px dashed rgba(232,205,146,.7);border-radius:12px;display:grid;place-items:center;color:#e8cd92;padding:20px;font-size:15px;line-height:1.6}
 .wechat h3{font-family:"Songti SC","Noto Serif SC",serif;font-size:22px}
@@ -107,14 +118,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 <body>
 <nav><div class="wrap">
 <a class="logo" href="#"><b>道</b><span>道森设计施工<small>DAOSEN DESIGN &amp; BUILD</small></span></a>
-<div class="links"><a href="#services">服务</a><a href="#process">流程</a><a href="#cases">案例风格</a><a href="#about">公司简介</a><a href="#faq">常见问题</a><a href="#contact" class="cta">免费咨询</a></div>
+<div class="links"><a href="#services">服务</a><a href="#process">流程</a><a href="#cases">案例风格</a><a href="#about">公司简介</a><a href="#faq">常见问题</a><a href="#contact" class="cta">免费量房</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
 <p class="eyebrow">郑州 · 设计与施工</p>
 <h1>先看效果，<br>再谈<em>施工</em>。</h1>
 <p class="lead">住宅、店铺、办公空间——从格局规划、风格设计到施工配合，一条线走完。方案先以效果图和视频直观呈现，确认了再往下推进，不靠想象装修。</p>
-<div class="actions"><a class="btn btn-gold" href="#contact">填写需求咨询</a><a class="btn btn-ghost" href="#process">看看合作流程</a></div>
+<div class="actions"><a class="btn btn-gold" href="#contact">免费量房 · 算报价</a><a class="btn btn-ghost" href="#process">看看合作流程</a></div>
 <div class="strip"><span><b>2021</b> 年成立</span><span>郑州本地 · 金水区</span><span>设计 + AI 效果呈现</span><span>住宅 / 店铺 / 办公</span></div>
 </div></header>
 
@@ -181,21 +192,36 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 </div></section>
 
 <section class="contact" id="contact"><div class="wrap">
-<p class="eyebrow">CONTACT</p>
-<h2>联系我们</h2>
-<p>填一下你的房子多大、什么户型、想要什么风格，提交后会生成邮件发到公司邮箱；也可以直接加微信，把户型图发过来聊。</p>
+<p class="eyebrow">FREE MEASURE &amp; QUOTE</p>
+<h2>免费量房 · 免费算报价</h2>
+<p class="free-line">您家的房子是多大？填面积和地址，提交后我们联系你，免费上门量房、免费算报价。</p>
+<p>不用先想清楚风格：填姓名、手机号、面积、小区地址和户型就行。提交后信息直接发到我们邮箱，我们尽快联系你约量房时间；也可以加微信把户型图发过来。</p>
+<div id="sentTip" hidden style="margin:28px auto 0;max-width:720px;background:rgba(201,164,92,.18);border:1px solid var(--gold);border-radius:12px;padding:18px 22px;color:var(--gold2);font-weight:600">✓ 已提交成功！我们收到你的手机号、面积和地址后，会尽快联系你约免费量房、算报价。</div>
 <div class="contact-grid">
-<form id="leadForm">
-<label for="f-name">姓名</label><input id="f-name" name="name" placeholder="怎么称呼你" required>
-<label for="f-phone">手机号</label><input id="f-phone" name="phone" type="tel" inputmode="tel" placeholder="方便联系的手机号" required>
-<label for="f-area">房子多大（面积 ㎡）</label><input id="f-area" name="area" type="number" min="1" placeholder="例如 89" required>
-<label for="f-type">户型 / 空间类型</label>
-<select id="f-type" name="type"><option>两室一厅</option><option>三室一厅 / 三室两厅</option><option>一室 / 公寓</option><option>四室及以上 / 大平层</option><option>奶茶 / 咖啡 / 餐饮店铺</option><option>零售店铺</option><option>办公室 / 工装</option><option>其他</option></select>
+<form id="leadForm" action="https://formsubmit.co/contact@daosendesign.dpdns.org" method="POST">
+<input type="hidden" name="_cc" value="805865500@qq.com"><input type="hidden" name="_subject" value="免费量房/算报价咨询">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://daosendesign.dpdns.org/design-construction/?sent=1">
+<span class="free-badge">限时免费 · 不收费</span>
+<h3>您家的房子是多大？<br><em>免费量房 + 免费算报价</em></h3>
+<p class="form-sub">填完点提交，我们收到后联系你约时间上门量房，按面积和需求逐项算报价，先看清再决定。</p>
+<div class="perks"><span>✓ 免费上门量房</span><span>✓ 免费算报价</span><span>✓ 先看效果再施工</span></div>
+<div class="row2">
+<div><label for="f-name">姓名 <i>*</i></label><input id="f-name" name="name" placeholder="怎么称呼你" required></div>
+<div><label for="f-phone">手机号 <i>*</i></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="方便联系的手机号" required></div>
+</div>
+<div class="row2">
+<div><label for="f-area">房子多大（面积 ㎡）<i>*</i></label><input id="f-area" name="area" type="number" min="1" inputmode="numeric" placeholder="例如 89" required></div>
+<div><label for="f-type">户型 / 空间类型</label>
+<select id="f-type" name="layout"><option>两室一厅</option><option>三室一厅 / 三室两厅</option><option>一室 / 公寓</option><option>四室及以上 / 大平层</option><option>奶茶 / 咖啡 / 餐饮店铺</option><option>零售店铺</option><option>办公室 / 工装</option><option>其他</option></select></div>
+</div>
+<label for="f-addr">小区 / 地址</label><input id="f-addr" name="address" placeholder="例如：金水区 XX 小区 / 店铺所在位置">
 <label for="f-style">想要的风格</label>
 <select id="f-style" name="style"><option>奶油风</option><option>现代极简风</option><option>意式轻奢</option><option>奶油轻法式</option><option>还没想好，想先聊聊</option><option>其他风格</option></select>
-<label for="f-msg">补充需求（可选）</label><textarea id="f-msg" name="message" placeholder="小区/位置、预算范围、入住时间等"></textarea>
-<button class="btn btn-gold" type="submit">提交咨询</button>
-<p class="form-note">点击提交会打开你的邮箱，内容已预填好，点发送即可发到 contact@daosendesign.dpdns.org。不想用邮件，也可以加右侧微信直接聊。</p>
+<label for="f-msg">补充需求（可选）</label><textarea id="f-msg" name="message" placeholder="预算范围、入住/开业时间、特别想要的空间等"></textarea>
+<button class="btn btn-gold" type="submit">免费预约量房</button>
+<p class="form-note">点提交后，你的姓名、手机号、面积、地址和需求会直接发到公司邮箱 contact@daosendesign.dpdns.org，我们尽快联系你。信息只用于联系量房，不外传。也可以加右侧微信直接聊。</p>
 </form>
 <div class="wechat">
 <h3>微信咨询</h3>
@@ -209,12 +235,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 </div></section>
 
 <script>
-document.getElementById('leadForm').addEventListener('submit',function(e){
-e.preventDefault();
-var v=function(id){return document.getElementById(id).value.trim()};
-var body='姓名：'+v('f-name')+'\n手机号：'+v('f-phone')+'\n房子面积：'+v('f-area')+' ㎡\n户型/空间类型：'+v('f-type')+'\n想要的风格：'+v('f-style')+'\n补充需求：'+v('f-msg');
-window.location.href='mailto:contact@daosendesign.dpdns.org?subject='+encodeURIComponent('装修设计咨询 - '+v('f-name'))+'&body='+encodeURIComponent(body);
-});
+if(new URLSearchParams(location.search).get('sent')==='1'){
+var tip=document.getElementById('sentTip');tip.hidden=false;
+tip.scrollIntoView({behavior:'smooth',block:'center'});
+}
 </script>
 
 <footer><div class="wrap"><span>© 2026 郑州道森建筑装饰设计有限公司</span><span><a href="../">公司官网</a> · 设计施工站</span></div></footer>
