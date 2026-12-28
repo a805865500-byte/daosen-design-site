@@ -1,50 +1,109 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>道森设计施工｜郑州装修设计与施工</title><meta name="description" content="郑州道森建筑装饰设计有限公司。免费量房，免费算报价。">
+<title>道森设计施工｜郑州装修设计与施工</title><meta name="description" content="郑州道森建筑装饰设计有限公司。家装、工装设计施工，免费量房，免费算报价。">
 <style>
-*{box-sizing:border-box;margin:0}body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;color:#222;background:#fff;line-height:1.7}
-.wrap{max-width:1000px;margin:auto;padding:0 20px}
-.hero img{width:100%;height:min(62vh,520px);object-fit:cover;display:block}
-.hero-text{padding:40px 0 8px;text-align:center}h1{font-size:clamp(30px,5vw,46px)}
-.hero-text p{color:#666;margin-top:10px}
-section{padding:48px 0}.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.case img{width:100%;height:210px;object-fit:cover;border-radius:10px;display:block}
-.case p{padding:8px 2px;font-size:15px}.case small{color:#999}
-.formbox{max-width:640px;margin:auto;border:2px solid #222;border-radius:16px;padding:32px}
-h2{font-size:26px;text-align:center}.sub{text-align:center;color:#777;margin:6px 0 20px}
-label{display:block;font-size:14px;margin:14px 0 6px}input,select,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;font:inherit}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;color:#1c1a17;background:#faf7f2;line-height:1.7}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.top{position:absolute;top:0;left:0;right:0;z-index:3;color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.brand{font-weight:800;letter-spacing:.18em;font-size:15px}.brand small{display:block;font-weight:400;letter-spacing:.32em;font-size:10px;opacity:.85;margin-top:2px}
+.top a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.65);padding:8px 18px;border-radius:999px;font-size:14px}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#222}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,.08) 42%,rgba(12,10,8,.78))}
+.hero-in{position:relative;z-index:2;width:100%;padding:130px 0 64px}
+.eyebrow{letter-spacing:.35em;font-size:12px;color:#e8c98a;font-weight:700}
+h1{font-family:"Songti SC","SimSun",serif;font-size:clamp(38px,7vw,72px);line-height:1.15;margin:14px 0 16px;font-weight:700}
+.hero p{font-size:clamp(16px,2.4vw,20px);color:#f2ece2;max-width:640px}
+.cta{display:inline-block;margin-top:28px;background:#c49a52;color:#fff;text-decoration:none;font-weight:800;padding:16px 36px;border-radius:999px;font-size:17px;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.points{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.points span{border:1px solid rgba(255,255,255,.45);background:rgba(0,0,0,.22);backdrop-filter:blur(6px);padding:7px 14px;border-radius:999px;font-size:13px}
+section{padding:72px 0 10px}
+.sec-head{text-align:center;margin-bottom:34px}
+.sec-head .eyebrow{color:#b07d2b}
+h2{font-family:"Songti SC","SimSun",serif;font-size:clamp(28px,4.5vw,40px);margin:8px 0 8px}
+.sec-head p{color:#7a7267}
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.case{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 28px rgba(60,45,20,.08)}
+.case img{width:100%;height:230px;object-fit:cover;display:block;transition:transform .5s}
+.case:hover img{transform:scale(1.04)}
+.case div{padding:14px 16px 16px}.case b{font-size:16px}.case p{color:#8a8174;font-size:13px;line-height:1.55;margin-top:3px}
+.tag{float:right;color:#b07d2b;background:#f6ecd9;font-size:11px;padding:2px 8px;border-radius:999px;margin-top:3px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.step{background:#211d18;color:#f4eee4;border-radius:18px;padding:26px}
+.step i{font-style:normal;color:#e8c98a;font-family:Georgia,serif;font-size:28px}
+.step b{display:block;font-size:18px;margin:8px 0 4px}.step p{color:#c9c0b2;font-size:14px}
+.form-sec{padding-bottom:76px}
+.formbox{max-width:680px;margin:auto;background:#fff;border-radius:24px;padding:40px;box-shadow:0 20px 55px rgba(60,45,20,.13);border-top:5px solid #c49a52}
+.formbox h2{text-align:center}.sub{text-align:center;color:#7a7267;margin:4px 0 10px}
+label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+input,select,textarea{width:100%;padding:14px;border:1px solid #e3dacd;border-radius:12px;font:inherit;background:#fdfbf8}
+input:focus,select:focus,textarea:focus{outline:2px solid #e8c98a;border-color:#c49a52}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-button{width:100%;margin-top:24px;padding:16px;border:0;border-radius:999px;background:#b07d2b;color:#fff;font-size:17px;font-weight:700;cursor:pointer}
-.note{text-align:center;color:#888;font-size:13px;margin-top:12px}
-.ok{display:none;background:#f0f7f0;border:1px solid #b9d8b9;padding:16px;border-radius:10px;text-align:center;margin-bottom:20px}
-footer{padding:8px 0 44px;text-align:center;color:#777;font-size:14px}
-@media(max-width:700px){.cases{grid-template-columns:1fr}.row{grid-template-columns:1fr}.formbox{padding:24px 18px}}
+button{width:100%;margin-top:26px;padding:17px;border:0;border-radius:999px;background:#211d18;color:#fff;font-size:17px;font-weight:800;letter-spacing:.06em;cursor:pointer}
+button:hover{background:#b07d2b}
+.note{text-align:center;color:#999;font-size:13px;margin-top:12px}
+.ok{display:none;background:#eef7ee;border:1px solid #b9d8b9;color:#256b25;padding:16px;border-radius:12px;text-align:center;margin-bottom:20px;font-weight:700}
+footer{background:#171410;color:#bdb2a1;padding:38px 0 96px;text-align:center;font-size:14px}
+footer b{color:#fff;letter-spacing:.14em}
+.sticky{position:fixed;left:16px;right:16px;bottom:14px;z-index:5;display:none}
+.sticky a{display:block;text-align:center;background:#c49a52;color:#fff;text-decoration:none;font-weight:800;padding:16px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.3)}
+@media(max-width:900px){.cases{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.hero{min-height:82vh}.steps{grid-template-columns:1fr}.row{grid-template-columns:1fr}.formbox{padding:30px 20px}.case img{height:170px}.sticky{display:block}section{padding-top:54px}}
 </style></head><body>
-<div class="hero"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1800&auto=format&fit=crop" alt="装修效果图">
-<div class="wrap hero-text"><h1>先看效果，再谈施工</h1><p>郑州装修设计施工 · 免费量房 · 免费算报价</p></div></div>
 
-<section><div class="wrap"><div class="cases">
-<div class="case"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=900&auto=format&fit=crop"><p>奶油风客厅 <small>风格示意</small></p></div>
-<div class="case"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=900&auto=format&fit=crop"><p>意式轻奢 <small>风格示意</small></p></div>
-<div class="case"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=900&auto=format&fit=crop"><p>两室一厅小户型 <small>户型示意</small></p></div>
+<header class="hero">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1800&auto=format&fit=crop" alt="高端住宅室内设计风格示意">
+<div class="top"><div class="wrap"><div class="brand">道森设计施工<small>DAOSEN DESIGN</small></div><a href="#contact">免费量房</a></div></div>
+<div class="wrap hero-in">
+<div class="eyebrow">郑州 · 家装 / 工装</div>
+<h1>先看效果<br>再谈施工</h1>
+<p>设计与施工一站式。从户型规划、风格效果到落地施工，先把房子装成什么样想清楚，再开工。</p>
+<a class="cta" href="#contact">免费量房 · 免费算报价</a>
+<div class="points"><span>✓ 免费上门量房</span><span>✓ 免费算报价</span><span>✓ 效果先行</span><span>✓ 家装 · 店铺 · 办公</span></div>
+</div></header>
+
+<section><div class="wrap">
+<div class="sec-head"><div class="eyebrow">STYLES</div><h2>多风格参考</h2><p>先找感觉，再定方向。以下为风格示意参考图</p></div>
+<div class="cases">
+<div class="case"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=900&auto=format&fit=crop" alt="奶油风客厅风格示意"><div><span class="tag">示意</span><b>奶油风</b><p>温柔治愈，适合客厅与主卧</p></div></div>
+<div class="case"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=900&auto=format&fit=crop" alt="意式轻奢风格示意"><div><span class="tag">示意</span><b>意式轻奢</b><p>黑白灰质感，高级耐看</p></div></div>
+<div class="case"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=900&auto=format&fit=crop" alt="现代极简风格示意"><div><span class="tag">示意</span><b>现代极简</b><p>干净利落，显大好打理</p></div></div>
+<div class="case"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=900&auto=format&fit=crop" alt="轻法式风格示意"><div><span class="tag">示意</span><b>轻法式</b><p>线条优雅，浪漫不繁琐</p></div></div>
+<div class="case"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=900&auto=format&fit=crop" alt="现代中式风格示意"><div><span class="tag">示意</span><b>现代中式</b><p>东方韵味，沉稳大气</p></div></div>
+<div class="case"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?q=80&w=900&auto=format&fit=crop" alt="中古风风格示意"><div><span class="tag">示意</span><b>中古风</b><p>复古木色，氛围感拉满</p></div></div>
+<div class="case"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=900&auto=format&fit=crop" alt="小户型风格示意"><div><span class="tag">示意</span><b>小户型显大</b><p>两室一厅，收纳与动线优先</p></div></div>
+<div class="case"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=900&auto=format&fit=crop" alt="工装店铺风格示意"><div><span class="tag">示意</span><b>工装 · 店铺</b><p>餐饮、零售、办公空间</p></div></div>
 </div></div></section>
 
-<section id="contact" style="padding-top:0"><div class="wrap"><div class="formbox">
+<section><div class="wrap">
+<div class="sec-head"><div class="eyebrow">PROCESS</div><h2>三步开始</h2></div>
+<div class="steps">
+<div class="step"><i>01</i><b>免费量房</b><p>上门量尺寸，看户型、采光和结构。</p></div>
+<div class="step"><i>02</i><b>方案与报价</b><p>定风格、做规划，报价算清楚再决定。</p></div>
+<div class="step"><i>03</i><b>设计施工</b><p>按方案施工落地，效果与实景对得上。</p></div>
+</div></div></section>
+
+<section class="form-sec" id="contact"><div class="wrap"><div class="formbox">
 <div class="ok" id="ok">✓ 已提交！我们会尽快联系你，约免费量房。</div>
 <h2>免费量房 · 免费算报价</h2><p class="sub">您家的房子是多大？填下面信息提交就行</p>
 <form action="https://formsubmit.co/contact@daosendesign.dpdns.org" method="POST">
-<input type="hidden" name="_cc" value="805865500@qq.com"><input type="hidden" name="_subject" value="免费量房/算报价咨询">
-<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://daosendesign.dpdns.org/design-construction/?sent=1">
+<input type="hidden" name="_cc" value="805865500@qq.com">
+<input type="hidden" name="_subject" value="免费量房/算报价咨询">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://daosendesign.dpdns.org/zx/?sent=1">
 <div class="row"><div><label>姓名</label><input name="name" required placeholder="怎么称呼你"></div>
 <div><label>手机号</label><input name="phone" required inputmode="tel" placeholder="方便联系你"></div></div>
 <div class="row"><div><label>房子面积（㎡）</label><input name="area" placeholder="比如 90"></div>
-<div><label>户型</label><select name="layout"><option>两室一厅</option><option>三室一厅</option><option>一室</option><option>店铺</option><option>办公</option><option>其他</option></select></div></div>
+<div><label>户型</label><select name="layout"><option>两室一厅</option><option>三室一厅</option><option>三室两厅</option><option>四室两厅</option><option>一室</option><option>店铺</option><option>办公</option><option>其他</option></select></div></div>
 <label>小区 / 地址</label><input name="address" placeholder="哪个小区">
-<label>想要的风格</label><select name="style"><option>奶油风</option><option>现代极简</option><option>意式轻奢</option><option>轻法式</option><option>还没想好</option></select>
+<label>想要的风格</label><select name="style"><option>奶油风</option><option>现代极简</option><option>意式轻奢</option><option>轻法式</option><option>现代中式</option><option>中古风</option><option>还没想好</option></select>
 <label>补充需求</label><textarea name="message" rows="3" placeholder="想怎么装，随便写"></textarea>
 <button type="submit">免费预约量房</button>
 <p class="note">提交后我们会电话联系你 · 不收费</p></form></div></div></section>
 
-<footer><div class="wrap">郑州道森建筑装饰设计有限公司 · 微信号待填（二维码待填）· contact@daosendesign.dpdns.org</div></footer>
+<footer><div class="wrap"><b>郑州道森建筑装饰设计有限公司</b><br>家装 · 工装 · 设计施工<br>微信号待填（二维码待填）· contact@daosendesign.dpdns.org</div></footer>
+<div class="sticky"><a href="#contact">免费量房 · 免费算报价</a></div>
 <script>if(location.search.includes('sent=1')){document.getElementById('ok').style.display='block';document.getElementById('contact').scrollIntoView()}</script>
 </body></html>
